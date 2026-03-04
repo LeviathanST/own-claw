@@ -1,0 +1,34 @@
+# Ignore everything in the root
+/*
+
+# But don't ignore these core workspace files/folders
+!AGENTS.md
+!SOUL.md
+!USER.md
+!TOOLS.md
+!PROJECT_NEKO_FILESYSTEM.md
+!.learnings/
+!.learnings/*.md
+!research/
+!plan/
+!specs/
+!projects/
+!agents/
+!memory/
+!HEARTBEAT.md
+!IDENTITY.md
+!SOUL_NEKO.md
+!SUB_AGENTS.md
+!.gitignore
+
+# Re-ignore nested private/binary data inside the whitelisted folders
+memory/private/
+*.db
+*.sqlite
+*.index
+.env
+*.key
+*.token
+node_modules/
+dist/
+tmp/
