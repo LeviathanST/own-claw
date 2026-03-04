@@ -1,0 +1,24 @@
+# Ignore everything in the root
+/*
+
+# But don't ignore these core workspace files/folders
+!workspace/
+!agents/**/workspace
+!.gitignore
+
+workspace/memory/
+workspace/plan/
+workspace/projects/
+workspace/research/
+# Re-ignore nested private/binary data inside the whitelisted folders
+memory/private/
+*.db
+*.sqlite
+*.index
+.env
+*.key
+*.token
+node_modules/
+dist/
+tmp/
+
